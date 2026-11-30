@@ -1,0 +1,20 @@
+# Compiled class files
+build/
+bin/
+*.class
+
+# Package output & large bundle binaries
+dist/package/
+*.exe
+
+# Tooling and IDE files
+.idea/
+*.iml
+nbproject/private/
+.settings/
+.project
+.classpath
+
+# Temp files
+sources.txt
+*.log

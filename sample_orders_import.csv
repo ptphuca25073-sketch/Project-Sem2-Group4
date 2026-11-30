@@ -1,0 +1,5 @@
+Customer,Product,Quantity,Notes
+BSNL Corporate Office,TEL-MOB-01,3,Batch import test order 1
+Global Telecom Services,TEL-WL-03,5,Batch import test order 2
+TechNova Labs Ltd,TEL-LL-02,2,Batch import test order 3
+011-23344556,TEL-VOIP-04,1,Corporate upgrade order
